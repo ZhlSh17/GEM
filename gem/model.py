@@ -41,6 +41,8 @@ class GEM(PreTrainedModel, GenerationMixin):
                 f"{GEM.base_model_prefix=} conflicts with the underlying base model {type(self._model)}. `from_pretrained` may not work as expected."
             )
 
+        self.post_init()
+
     @property
     def tokenizer(self) -> PreTrainedTokenizerBase:
         if not hasattr(self, "_tokenizer"):
