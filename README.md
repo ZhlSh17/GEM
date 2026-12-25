@@ -5,7 +5,8 @@
   <a href="https://arxiv.org/abs/2608.13200">📖 Paper</a>
 </p>
 
-GEM is a Generative Embedding Model that unifies generation and embedding within a single model. GEM augments retrieval by explicitly reasoning about user intent and relevance criteria, and it is trained to produce reasoning-aligned embeddings.
+GEM is a Generative Embedding Model that unifies reasoning and embedding within a single model. It augments retrieval by explicitly reasoning about user intent and relevance criteria, shifting from conventional `<query, doc>` matching to `<query + relevance reasoning, doc>` matching. GEM is trained to produce reasoning-aligned embeddings, promoting consistency between reasoning and retrieval.
+
 
 
 ## Table of Contents
