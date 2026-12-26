@@ -66,10 +66,10 @@ query = '''"There is always a day when the flower blooms again."
 Find me some similar poems.'''
 
 # if you only need the embedding
-q_embs = gem.generate_then_encode([query], max_new_tokens=512, do_sample=False)
+q_embs = gem.generate_then_encode([query], max_new_tokens=1024, do_sample=False)
 
 # optionally, set `return_generation=True` to return the response
-q_embs, resps = gem.generate_then_encode([query],  max_new_tokens=512, do_sample=False, return_generation=True)
+q_embs, resps = gem.generate_then_encode([query],  max_new_tokens=1024, do_sample=False, return_generation=True)
 print(resps[0])
 ```
 
@@ -81,7 +81,7 @@ __Alternatively, we recommend using the higher-level API, `encode_queries`, whic
 query = '''"There is always a day when the flower blooms again."
 Find me some similar poems.'''
 
-q_embs = gem.encode_queries([query], max_new_tokens=512, do_sample=False)
+q_embs = gem.encode_queries([query], max_new_tokens=1024, do_sample=False)
 ```
 
 #### 1.3.2 Embed-only
